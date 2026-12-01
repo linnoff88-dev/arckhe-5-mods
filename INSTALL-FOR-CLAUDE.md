@@ -2,7 +2,7 @@
 
 The user handed you this folder (or the zip it came in) and asked you to install the mods. Follow these steps in order. Run the commands yourself; only stop to ask the user when a step says so.
 
-This bundle holds Claude Code mods by INEMA.CLUB, as one plugin marketplace named `5-mods`:
+This bundle holds Claude Code mods by ARCKHÉ, as one plugin marketplace named `5-mods`:
 
 | Mod | Plugin id |
 |---|---|

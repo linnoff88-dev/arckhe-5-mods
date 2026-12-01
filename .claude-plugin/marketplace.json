@@ -1,8 +1,8 @@
 {
   "name": "5-mods",
-  "description": "Claude Code mods by INEMA.CLUB: cache savings, recording mode, a /goal progress bar, a guard for parallel chats, and next-step suggestions",
+  "description": "Claude Code mods by ARCKHÉ: cache savings, recording mode, a /goal progress bar, a guard for parallel chats, and next-step suggestions",
   "owner": {
-    "name": "INEMA.CLUB"
+    "name": "ARCKHÉ"
   },
   "plugins": [
     {

@@ -1,12 +1,12 @@
-﻿# 5-mods â€” cinco mods para o Claude Code
+# 5-mods â€” cinco mods para o Claude Code
 
 **ðŸ‡§ðŸ‡· [PortuguÃªs](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [EspaÃ±ol](README.es.md)**
 
-[![5-mods](guia/assets/banner.jpg)](https://inematds.github.io/5-mods/guia/)
+[![5-mods](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-5-mods/guia/)
 
 ## ðŸ“– Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/5-mods/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-5-mods/guia/**
 
 Cinco **mods** prontos para o Claude Code: economizar em chats grandes, esconder dados sensÃ­veis enquanto vocÃª grava, acompanhar o progresso de um `/goal`, evitar que dois chats editem o mesmo arquivo e receber sugestÃµes de prÃ³ximo passo ao fim de cada resposta.
 
@@ -263,4 +263,4 @@ MIT â€” ver [LICENSE](LICENSE).
 
 ---
 
-Projeto adaptado da comunidade INEMA TDS - Marca Arckhe
+Projeto ARCKHÉ

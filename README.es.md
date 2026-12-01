@@ -2,11 +2,11 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![5-mods](guia/assets/banner-es.jpg)](https://inematds.github.io/5-mods/guia/es/)
+[![5-mods](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-5-mods/guia/es/)
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://inematds.github.io/5-mods/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-5-mods/guia/es/**
 
 Cinco **mods** listos para Claude Code: ahorrar en chats grandes, ocultar datos sensibles mientras grabas, seguir el progreso de un `/goal`, evitar que dos chats editen el mismo archivo y recibir sugerencias de próximo paso al final de cada respuesta.
 

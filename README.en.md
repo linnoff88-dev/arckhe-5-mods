@@ -2,11 +2,11 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![5-mods](guia/assets/banner-en.jpg)](https://inematds.github.io/5-mods/guia/en/)
+[![5-mods](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-5-mods/guia/en/)
 
 ## 📖 User guide
 
-Full guide (landing page + step by step): **https://inematds.github.io/5-mods/guia/en/**
+Full guide (landing page + step by step): **https://linnoff88-dev.github.io/arckhe-5-mods/guia/en/**
 
 Five ready-made **mods** for Claude Code: save money on big chats, hide sensitive data while you record, track the progress of a `/goal`, stop two chats from editing the same file and get next-step suggestions at the end of each reply.
 
