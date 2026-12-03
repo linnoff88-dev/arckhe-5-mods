@@ -1,3 +1,5 @@
+[![arckhe-5-mods — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-5-mods/)
+
 # 5-mods â€” cinco mods para o Claude Code
 
 **ðŸ‡§ðŸ‡· [PortuguÃªs](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [EspaÃ±ol](README.es.md)**
