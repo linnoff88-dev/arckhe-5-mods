@@ -73,10 +73,10 @@ For behavior the settings don't cover (what a line shows, new patterns to mask, 
 **Then, every time:**
 
 1. Bump `version` in `<mod>/.claude-plugin/plugin.json` (1.0.0 to 1.0.1, and so on). Installs are copies: without a new version, the update does nothing.
-2. Validate: `claude plugin validate --strict "<home>/.claude/5-mods/<mod>"`. Fix everything it reports.
+2. Validate: `claude plugin validate --strict "<home>/.claude/arckhe-5-mods/<mod>"`. Fix everything it reports.
 3. Reinstall: `claude plugin marketplace update 5-mods`, then `claude plugin update <mod>@5-mods`.
 4. Tell the user to open a new chat to load it (in the terminal, quit and run `claude` again). `/reload-plugins` and `/clear` don't reload mod code.
-5. Add a line to `~/.claude/5-mods/CHANGES.md` (make it if needed): the date, the mod, the new version, and what changed in one sentence. A future reinstall or update of the bundle replaces these files, and this list is how the change gets redone.
+5. Add a line to `~/.claude/arckhe-5-mods/CHANGES.md` (make it if needed): the date, the mod, the new version, and what changed in one sentence. A future reinstall or update of the bundle replaces these files, and this list is how the change gets redone.
 
 ## Turning a mod off or removing it
 

@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![5-mods](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-5-mods/guia/es/)
+[![5-mods](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-5-mods/guia/es/)
 
 ## 📖 Guía de uso
 

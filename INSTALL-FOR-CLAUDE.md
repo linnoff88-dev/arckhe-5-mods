@@ -30,7 +30,7 @@ The marketplace points at a folder on disk, and later changes happen there, so t
 
 1. The home is `~/.claude/5-mods` (on Windows, `C:\Users\<user>\.claude\5-mods`). Use the real home folder, even if `CLAUDE_CONFIG_DIR` is set.
 2. If you were given the zip, extract it to a temporary folder with `unzip`, or on Windows with PowerShell `Expand-Archive`. (Git Bash's `tar` can't read zip files.) It contains one folder, `5-mods`.
-3. Copy the **contents** of that folder into `~/.claude/5-mods`, so `~/.claude/5-mods/.claude-plugin/marketplace.json` exists. Keep the dot folders (`.claude-plugin`).
+3. Copy the **contents** of that folder into `~/.claude/5-mods`, so `~/.claude/arckhe-5-mods/.claude-plugin/marketplace.json` exists. Keep the dot folders (`.claude-plugin`).
 4. If `~/.claude/5-mods` already exists, this is a reinstall or an update. Read its `CHANGES.md` first if there is one: it lists the user's own changes. Keep a copy of the old folder (rename it to `5-mods.old-<date>`), copy the new files in, and tell the user which of their changes need to be redone.
 
 ## 3. Add the marketplace
@@ -74,7 +74,7 @@ If one says it's already installed, run `claude plugin update <id>` instead.
 
 ## 5. Check the install
 
-Run `claude plugin list`. All five should show as installed and enabled, version 1.0.0 (or higher). If one is missing or shows an error, run `claude plugin validate --strict "<home>/.claude/5-mods/<mod>"` and fix what it reports before you go on.
+Run `claude plugin list`. All five should show as installed and enabled, version 1.0.0 (or higher). If one is missing or shows an error, run `claude plugin validate --strict "<home>/.claude/arckhe-5-mods/<mod>"` and fix what it reports before you go on.
 
 ## 6. Leave a note for future chats
 
@@ -82,7 +82,7 @@ Add this to the end of the user's global `CLAUDE.md`: `$CLAUDE_CONFIG_DIR/CLAUDE
 
 ```markdown
 ## Claude Code mods (5-mods)
-Cache Keeper, Recording Mode, Goal Meter, Collision Guard, and Next Steps are installed from <home>/.claude/5-mods (marketplace `5-mods`). When I ask to change how one of them works, read <home>/.claude/5-mods/CUSTOMIZE.md first.
+Cache Keeper, Recording Mode, Goal Meter, Collision Guard, and Next Steps are installed from <home>/.claude/5-mods (marketplace `5-mods`). When I ask to change how one of them works, read <home>/.claude/arckhe-5-mods/CUSTOMIZE.md first.
 ```
 
 This is how a chat next week knows where the mods live when the user says "make recording mode hide my clients folder".
